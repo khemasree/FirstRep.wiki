@@ -1,9 +1,9 @@
 Github: I have installed github software,created account and also installed desktop version , please find the attached screenshot for reference
 ![](https://github.com/khemasree/FirstRep/blob/master/Documentation/Github%20desktop.PNG)
-![](https://github.com/khemasree/FirstRep/blob/master/Documentation/Github%20web.PNG
+![](https://github.com/khemasree/FirstRep/blob/master/Documentation/Github%20web.PNG)
 
 Zenhub: Linked zenhub with github and also added chrome extension.Please verify the attached screenshot
-![](https://github.com/khemasree/FirstRep/blob/master/Documentation/zenhub.PNG
+![](https://github.com/khemasree/FirstRep/blob/master/Documentation/zenhub.PNG)
 
 Creatly: created account in creatly.com, attached the screenshot for reference
 ![](https://github.com/khemasree/FirstRep/blob/master/Documentation/creatly.PNG)
